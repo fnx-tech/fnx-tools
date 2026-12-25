@@ -1,0 +1,44 @@
+diff --git a/vite.config.ts b/vite.config.ts
+index 6665f0a..d4944da 100644
+--- a/vite.config.ts
++++ b/vite.config.ts
+@@ -84,6 +84,31 @@ function baseHref(base: string): Plugin {
+   };
+ }
+ 
++// curlconverter's browser parser asks for tree-sitter.wasm and tree-sitter-bash.wasm at the site root
++// ("/tree-sitter-bash.wasm"), which is wrong when the app is served under a path. Resolve both against
++// the page's <base href> instead (they are shipped from public/).
++function curlconverterWasmBase(): Plugin {
++  return {
++    name: 'it-tools:curlconverter-wasm-base',
++    apply: 'build',
++    transform(code, id) {
++      if (!/curlconverter[\/]dist[\/]src[\/]shell[\/]webParser\.js$/.test(id)) {
++        return null;
++      }
++
++      const next = code
++        .replace('return "/" + scriptName;', 'return new URL(scriptName, document.baseURI).href;')
++        .replace('Parser.Language.load("/tree-sitter-bash.wasm")', 'Parser.Language.load(new URL("tree-sitter-bash.wasm", document.baseURI).href)');
++
++      if (next === code) {
++        throw new Error('it-tools:curlconverter-wasm-base: webParser.js no longer has the root paths to replace');
++      }
++
++      return { code: next, map: null };
++    },
++  };
++}
++
+ // Locales are code-split: only en is bundled eagerly, the rest become lazy chunks fetched on
+ // first use (see src/plugins/i18n.plugin.ts). VITE_AVAILABLE_LOCALES filters the locales
+ // offered at runtime instead of trimming the build.
+@@ -93,6 +118,7 @@ const includeLocales = [resolve(__dirname, 'src/tools/*/locales/**'), resolve(__
+ export default defineConfig({
+   plugins: [
+     baseHref(baseUrl),
++    curlconverterWasmBase(),
+     VueI18n({
+       runtimeOnly: true,
+       compositionOnly: true,

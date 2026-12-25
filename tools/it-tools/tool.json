@@ -1,0 +1,121 @@
+{
+  "id": "it-tools",
+  "name": {
+    "en": "IT Tools",
+    "ar": "IT Tools"
+  },
+  "summary": {
+    "en": "Hundreds of small tools for developers: converters, generators, formatters.",
+    "ar": "مئات الأدوات الصغيرة للمطوّرين: محوّلات ومولّدات ومنسّقات."
+  },
+  "category": "developers",
+  "kind": "source",
+  "source": "https://github.com/sharevb/it-tools",
+  "license": "GPL-3.0",
+  "icon": "icon.svg",
+  "iconSource": "logo.svg",
+  "version": "2026-10-18-bb00dcb",
+  "build": {
+    "repo": "https://github.com/sharevb/it-tools",
+    "ref": "chore/all-my-stuffs",
+    "commit": "bb00dcb8de1e0e9f7da835ac6479342a371bf29d",
+    "node": "24",
+    "commands": [
+      "npm install --prefix ../.pnpm-12.6.0 --no-audit --no-fund pnpm@12.6.0",
+      "../.pnpm-12.6.0/node_modules/.bin/pnpm install --ignore-scripts --frozen-lockfile",
+      "../.pnpm-12.6.0/node_modules/.bin/pnpm build"
+    ],
+    "env": {
+      "BASE_URL": "/it-tools/",
+      "VITE_VERCEL_ENV": "production",
+      "VITE_TRACKER_ENABLED": "false",
+      "CI": "true",
+      "NODE_OPTIONS": "--max-old-space-size=8192"
+    },
+    "out": "dist",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  "serve": {
+    "spa": true,
+    "headers": {
+      "Cross-Origin-Opener-Policy": "same-origin",
+      "Cross-Origin-Embedder-Policy": "require-corp"
+    }
+  },
+  "outside": [
+    {
+      "host": "cdn.jsdelivr.net",
+      "why": "Only when a tool needs one of its files: the code editors (Monaco) on first use, the OCR tool (Tesseract worker), the background remover, translator and math OCR (ONNX runtime files), GIF to MP4 (ffmpeg), the currency converter (exchange rates) and My IP (IP info data). Never on page load."
+    },
+    {
+      "host": "huggingface.co",
+      "why": "Only when the visitor runs the translator, the background remover or the math OCR tool: the AI model (and its files, which Hugging Face may serve from its own download hosts) is downloaded the first time and cached in the browser."
+    },
+    {
+      "host": "cloudflare-dns.com",
+      "why": "DNS query and DNSBL checker: sends the domain the visitor types, only when they run a lookup."
+    },
+    {
+      "host": "rdap.org",
+      "why": "DNS query tool: WHOIS lookup (RDAP) of the domain the visitor types, only when they run it."
+    },
+    {
+      "host": "www.schemastore.org",
+      "why": "JSON viewer and YAML viewer: loads the public list of JSON schemas when the visitor uses schema validation."
+    },
+    {
+      "host": "api.github.com",
+      "why": "Gitignore and gitattributes generators: lists the available templates when the tool opens."
+    },
+    {
+      "host": "raw.githubusercontent.com",
+      "why": "Gitignore and gitattributes generators: downloads the template files the visitor picks."
+    },
+    {
+      "host": "api4.ipify.org",
+      "why": "My IP tool: asks for the visitor's public IPv4 address when the tool opens."
+    },
+    {
+      "host": "api6.ipify.org",
+      "why": "My IP tool: asks for the visitor's public IPv6 address when the tool opens."
+    },
+    {
+      "host": "ipinfo.io",
+      "why": "IP geolocation tool: sends the IP (and the optional token) the visitor types, only when they run a lookup."
+    },
+    {
+      "host": "tile.openstreetmap.org",
+      "why": "Geo coordinates converter: map tiles, when the tool opens."
+    },
+    {
+      "host": "fonts.googleapis.com",
+      "why": "Unicode formatter and Pomodoro timer: load a Google font when the tool opens."
+    },
+    {
+      "host": "fonts.gstatic.com",
+      "why": "Unicode formatter: the font files of the Google font above."
+    },
+    {
+      "host": "upload.wikimedia.org",
+      "why": "HTML object generator: shows a Wikimedia placeholder portrait in its generated card preview."
+    },
+    {
+      "host": "cors.outils-libre.org",
+      "why": "Short URL expander: the default CORS proxy that receives the short link the visitor types, only when they expand a link (the visitor can change it)."
+    }
+  ],
+  "dates": {
+    "added": "2026-10-19",
+    "updated": "2026-10-19",
+    "checked": "2026-10-19"
+  },
+  "history": [
+    {
+      "version": "2026-10-18-bb00dcb",
+      "date": "2026-10-19",
+      "note": "First build from source, under the base path /it-tools/, tracker switched off."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "livecodes",
+  "name": {
+    "en": "LiveCodes",
+    "ar": "LiveCodes"
+  },
+  "summary": {
+    "en": "Write and run code in the browser, in 90+ languages.",
+    "ar": "اكتب الشيفرة وشغّلها في المتصفح بأكثر من 90 لغة برمجة."
+  },
+  "category": "developers",
+  "kind": "hosted",
+  "source": "https://github.com/live-codes/livecodes",
+  "license": "MIT",
+  "icon": "icon.png",
+  "iconSource": "livecodes/assets/images/android-chrome-192x192.png",
+  "version": "v49",
+  "release": {
+    "url": "https://github.com/live-codes/livecodes/releases/download/v49/livecodes-v49.zip",
+    "sha256": "bda5ce0dd35de3e6d43c16f9dd9a236f42058b3fbc31a2fe319907862507c043",
+    "root": "",
+    "entry": "index.html"
+  },
+  "serve": {
+    "headers": {
+      "Access-Control-Allow-Origin": "*"
+    }
+  },
+  "updates": {
+    "github": "live-codes/livecodes",
+    "asset": "^livecodes-.*.zip$",
+    "entry": "index.html"
+  },
+  "dates": {
+    "added": "2026-10-17",
+    "updated": "2026-10-17",
+    "checked": "2026-10-17"
+  },
+  "history": [
+    {
+      "version": "v49",
+      "date": "2026-10-17",
+      "note": "Release used as is: public sandbox and public code services."
+    }
+  ]
+}

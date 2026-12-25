@@ -1,0 +1,63 @@
+{
+  "id": "minipaint",
+  "name": {
+    "en": "miniPaint",
+    "ar": "miniPaint"
+  },
+  "summary": {
+    "en": "Edit photos in the browser: crop, layers, filters and text.",
+    "ar": "حرّر صورك في المتصفح: قصّ وطبقات ومؤثرات ونصوص."
+  },
+  "category": "images",
+  "kind": "source",
+  "source": "https://github.com/viliusle/miniPaint",
+  "license": "MIT",
+  "icon": "icon.png",
+  "iconSource": "images/favicon.png",
+  "version": "v4.14.3",
+  "build": {
+    "repo": "https://github.com/viliusle/miniPaint",
+    "ref": "v4.14.3",
+    "commit": "a79733eb803fc97084ef0ee4faa96b031e69e1c0",
+    "include": [
+      "index.html",
+      "dist",
+      "images",
+      "src/js/libs/gifjs",
+      "MIT-LICENSE.txt"
+    ]
+  },
+  "outside": [
+    {
+      "host": "pixabay.com",
+      "why": "Image search: contacted only when the visitor uses the Pixabay image search."
+    },
+    {
+      "host": "fonts.googleapis.com",
+      "why": "Font list and font files for the text tool: contacted only when the visitor opens the text tool's font list."
+    },
+    {
+      "host": "fonts.gstatic.com",
+      "why": "The font files the Google Fonts stylesheet points to: contacted only when a Google font is chosen in the text tool."
+    },
+    {
+      "host": "www.googleapis.com",
+      "why": "Google Fonts list (webfonts API): contacted only when the visitor opens the text tool's font list."
+    }
+  ],
+  "updates": {
+    "github": "viliusle/miniPaint"
+  },
+  "dates": {
+    "added": "2026-10-17",
+    "updated": "2026-10-17",
+    "checked": "2026-10-17"
+  },
+  "history": [
+    {
+      "version": "v4.14.3",
+      "date": "2026-10-17",
+      "note": "First version on fnx.tools."
+    }
+  ]
+}

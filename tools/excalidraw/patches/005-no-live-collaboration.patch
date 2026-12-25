@@ -1,0 +1,13 @@
+diff --git a/excalidraw-app/App.tsx b/excalidraw-app/App.tsx
+index 2cb6e77..e8c4157 100644
+--- a/excalidraw-app/App.tsx
++++ b/excalidraw-app/App.tsx
+@@ -330,7 +330,7 @@ const initializeScene = async (opts: {
+ 
+ const ExcalidrawWrapper = () => {
+   const [errorMessage, setErrorMessage] = useState("");
+-  const isCollabDisabled = isRunningInIframe();
++  const isCollabDisabled = true;
+ 
+   const { editorTheme, appTheme, setAppTheme } = useHandleAppTheme();
+ 

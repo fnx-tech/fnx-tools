@@ -1,0 +1,35 @@
+{
+  "id": "svgomg",
+  "name": {
+    "en": "SVGOMG",
+    "ar": "SVGOMG"
+  },
+  "summary": {
+    "en": "Make SVG files smaller for websites.",
+    "ar": "صغّر حجم ملفات SVG لتناسب المواقع."
+  },
+  "category": "images",
+  "kind": "source",
+  "source": "https://github.com/jakearchibald/svgomg",
+  "license": "MIT",
+  "icon": "icon.png",
+  "iconSource": "imgs/icon.png",
+  "version": "1.17.0",
+  "build": {
+    "repo": "https://github.com/jakearchibald/svgomg",
+    "ref": "gh-pages",
+    "commit": "dbdb48221e2c00718b8108ccd5b8b262c4deea9b"
+  },
+  "dates": {
+    "added": "2026-10-17",
+    "updated": "2026-10-17",
+    "checked": "2026-10-17"
+  },
+  "history": [
+    {
+      "version": "1.17.0",
+      "date": "2026-10-17",
+      "note": "First copy: the ready-built gh-pages site."
+    }
+  ]
+}

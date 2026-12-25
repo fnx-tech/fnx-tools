@@ -1,0 +1,117 @@
+{
+  "id": "bentopdf",
+  "name": {
+    "en": "BentoPDF",
+    "ar": "BentoPDF"
+  },
+  "summary": {
+    "en": "Merge, split, compress and convert PDF files on your device.",
+    "ar": "ادمج ملفات PDF وقسّمها واضغطها وحوّلها على جهازك."
+  },
+  "category": "documents",
+  "kind": "source",
+  "source": "https://github.com/alam00000/bentopdf",
+  "license": "AGPL-3.0-only",
+  "icon": "icon.svg",
+  "iconSource": "images/favicon.svg",
+  "version": "v2.8.8",
+  "build": {
+    "repo": "https://github.com/alam00000/bentopdf",
+    "ref": "v2.8.8",
+    "commit": "f96cd4e5166f3d51393dfe9f3c440b5bb77802f1",
+    "node": "20",
+    "commands": [
+      "npm ci",
+      "bash scripts/prepare-airgap.sh --skip-docker --wasm-base-url https://fnx.tools/bentopdf/wasm --ocr-languages eng,ara --output-dir airgap",
+      "npx vite build",
+      "node scripts/generate-i18n-pages.mjs",
+      "node scripts/generate-sitemap.mjs",
+      "bash -c \"set -e; find dist -name '*.br' -delete; find dist -name '*.gz' ! -path 'dist/libreoffice-wasm/*' -delete; mkdir -p dist/wasm/pymupdf dist/wasm/gs dist/wasm/cpdf dist/wasm/ocr/core dist/wasm/ocr/lang-data dist/wasm/ocr/fonts airgap/x/gs airgap/x/cpdf airgap/x/tess; tar xzf airgap/bentopdf-pymupdf-wasm-*.tgz -C dist/wasm/pymupdf --strip-components=1; tar xzf airgap/bentopdf-gs-wasm-*.tgz -C airgap/x/gs; cp -r airgap/x/gs/package/assets/* dist/wasm/gs/; tar xzf airgap/coherentpdf-*.tgz -C airgap/x/cpdf; cp -r airgap/x/cpdf/package/dist/* dist/wasm/cpdf/; tar xzf airgap/tesseract.js-[0-9]*.tgz -C airgap/x/tess; cp airgap/x/tess/package/dist/worker.min.js dist/wasm/ocr/worker.min.js; tar xzf airgap/tesseract.js-core-*.tgz -C dist/wasm/ocr/core --strip-components=1; cp airgap/tesseract-langdata/*.traineddata.gz dist/wasm/ocr/lang-data/; cp airgap/ocr-fonts/* dist/wasm/ocr/fonts/\""
+    ],
+    "env": {
+      "BASE_URL": "/bentopdf/",
+      "SIMPLE_MODE": "true",
+      "DISABLE_GITHUB_STARS": "true",
+      "SITE_URL": "https://fnx.tools/bentopdf/",
+      "NODE_OPTIONS": "--max-old-space-size=3072",
+      "HUSKY": "0",
+      "VITE_WASM_PYMUPDF_URL": "/bentopdf/wasm/pymupdf/",
+      "VITE_WASM_GS_URL": "/bentopdf/wasm/gs/",
+      "VITE_WASM_CPDF_URL": "/bentopdf/wasm/cpdf/",
+      "VITE_TESSERACT_WORKER_URL": "/bentopdf/wasm/ocr/worker.min.js",
+      "VITE_TESSERACT_CORE_URL": "/bentopdf/wasm/ocr/core",
+      "VITE_TESSERACT_LANG_URL": "/bentopdf/wasm/ocr/lang-data",
+      "VITE_TESSERACT_AVAILABLE_LANGUAGES": "eng,ara",
+      "VITE_OCR_FONT_BASE_URL": "/bentopdf/wasm/ocr/fonts"
+    },
+    "out": "dist",
+    "exclude": [
+      "wasm/pymupdf/build_scripts"
+    ],
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  "updates": {
+    "github": "alam00000/bentopdf",
+    "asset": "^dist-.*.zip$",
+    "entry": "index.html"
+  },
+  "dates": {
+    "added": "2026-10-17",
+    "updated": "2026-10-17",
+    "checked": "2026-10-17"
+  },
+  "history": [
+    {
+      "version": "v2.8.8",
+      "date": "2026-10-17",
+      "note": "Replaces Stirling PDF, which needed a server. Built from the upstream source with its own self-hosting settings (simple mode, base path /bentopdf/); PDF engines and OCR (English and Arabic) are served from our own copy."
+    }
+  ],
+  "serve": {
+    "headers": {
+      "Cross-Origin-Opener-Policy": "same-origin",
+      "Cross-Origin-Embedder-Policy": "require-corp",
+      "Cross-Origin-Resource-Policy": "cross-origin"
+    }
+  },
+  "outside": [
+    {
+      "host": "timestamp.digicert.com",
+      "why": "Digital-signature timestamp server, contacted only when a visitor signs a PDF and picks it as the timestamp authority."
+    },
+    {
+      "host": "timestamp.sectigo.com",
+      "why": "Digital-signature timestamp server, contacted only when a visitor signs a PDF and picks it as the timestamp authority."
+    },
+    {
+      "host": "ts.ssl.com",
+      "why": "Digital-signature timestamp server, contacted only when a visitor signs a PDF and picks it as the timestamp authority."
+    },
+    {
+      "host": "freetsa.org",
+      "why": "Digital-signature timestamp server, contacted only when a visitor signs a PDF and picks it as the timestamp authority."
+    },
+    {
+      "host": "tsa.mesign.com",
+      "why": "Digital-signature timestamp server, contacted only when a visitor signs a PDF and picks it as the timestamp authority."
+    },
+    {
+      "host": "timestamp.apple.com",
+      "why": "Digital-signature timestamp server, contacted only when a visitor signs a PDF and picks it as the timestamp authority."
+    },
+    {
+      "host": "timestamp.entrust.net",
+      "why": "Digital-signature timestamp server, contacted only when a visitor signs a PDF and picks it as the timestamp authority."
+    },
+    {
+      "host": "www.langedge.jp",
+      "why": "Digital-signature timestamp server, contacted only when a visitor signs a PDF and picks it as the timestamp authority."
+    },
+    {
+      "host": "cdn.jsdelivr.net",
+      "why": "Fallback fonts (Arabic, CJK, Hebrew, Latin) for text added in the PDF editor, fetched only when the editor needs a font the PDF does not have. The PDF engines and OCR files are served from our own copy and do not use it."
+    }
+  ]
+}

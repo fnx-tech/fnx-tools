@@ -1,0 +1,135 @@
+diff --git a/src/components/Navbar.js b/src/components/Navbar.js
+index 7a29cf9..7b1da67 100644
+--- a/src/components/Navbar.js
++++ b/src/components/Navbar.js
+@@ -228,8 +228,6 @@ const ExternalDropdownItem = styled.a`
+ const Navbar = () => {
+   const [showTestsDropdown, setShowTestsDropdown] = useState(false);
+   const [showToolsDropdown, setShowToolsDropdown] = useState(false);
+-  const [showDiscsDropdown, setShowDiscsDropdown] = useState(false);
+-  const [showHardwareDropdown, setShowHardwareDropdown] = useState(false);
+   const [showSoftwareDropdown, setShowSoftwareDropdown] = useState(false);
+   const [isMenuOpen, setIsMenuOpen] = useState(false);
+   const navRef = useRef(null);
+@@ -237,8 +235,6 @@ const Navbar = () => {
+   const closeAllDropdowns = () => {
+     setShowTestsDropdown(false);
+     setShowToolsDropdown(false);
+-    setShowDiscsDropdown(false);
+-    setShowHardwareDropdown(false);
+     setShowSoftwareDropdown(false);
+   };
+ 
+@@ -380,112 +376,6 @@ const Navbar = () => {
+             </DropdownContent>
+           </DropdownContainer>
+ 
+-          {/* Calibration Discs */}
+-          <DropdownContainer 
+-            onMouseEnter={() => handleDropdownHover(setShowDiscsDropdown, true)}
+-            onMouseLeave={() => handleDropdownHover(setShowDiscsDropdown, false)}
+-          >
+-            <DropdownButton 
+-              show={showDiscsDropdown}
+-              onClick={() => handleDropdownClick(setShowDiscsDropdown, showDiscsDropdown)}
+-            >
+-              Calibration Discs
+-              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+-                <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+-              </svg>
+-            </DropdownButton>
+-            <DropdownContent show={showDiscsDropdown}>
+-            <ExternalDropdownItem 
+-                href="https://amzn.to/49qsgGm"
+-                target="_blank"
+-                rel="noopener noreferrer"
+-              >
+-                Digital Video Essentials HD Basics
+-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+-                  <path d="M21 3h-6m6 0l-9 9m9-9v6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+-                </svg>
+-              </ExternalDropdownItem>
+-              <ExternalDropdownItem 
+-                href="https://amzn.to/4nugIFo"
+-                target="_blank"
+-                rel="noopener noreferrer"
+-              >
+-                Disney WOW Calibration Disc
+-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+-                  <path d="M21 3h-6m6 0l-9 9m9-9v6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+-                </svg>
+-              </ExternalDropdownItem>
+-            <ExternalDropdownItem
+-                href="https://amzn.to/4oB33gK"
+-                target="_blank"
+-                rel="noopener noreferrer"
+-              >
+-                Spears & Munsil HD Benchmark and Calibration Disc
+-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+-                  <path d="M21 3h-6m6 0l-9 9m9-9v6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+-                </svg>
+-              </ExternalDropdownItem>
+-            </DropdownContent>
+-          </DropdownContainer>
+-
+-          {/* Calibration Hardware */}
+-          <DropdownContainer 
+-            onMouseEnter={() => handleDropdownHover(setShowHardwareDropdown, true)}
+-            onMouseLeave={() => handleDropdownHover(setShowHardwareDropdown, false)}
+-          >
+-            <DropdownButton 
+-              show={showHardwareDropdown}
+-              onClick={() => handleDropdownClick(setShowHardwareDropdown, showHardwareDropdown)}
+-            >
+-              Calibration Hardware
+-              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+-                <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+-              </svg>
+-            </DropdownButton>
+-            <DropdownContent show={showHardwareDropdown}>
+-            <ExternalDropdownItem 
+-                href="https://amzn.to/47sfXqr"
+-                target="_blank"
+-                rel="noopener noreferrer"
+-              >
+-                Calibrite Display 123 Colorimeter
+-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+-                  <path d="M21 3h-6m6 0l-9 9m9-9v6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+-                </svg>
+-              </ExternalDropdownItem>
+-              <ExternalDropdownItem 
+-                href="https://amzn.to/43DioFx"
+-                target="_blank"
+-                rel="noopener noreferrer"
+-              >
+-                Calibrite Display Pro HL
+-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+-                  <path d="M21 3h-6m6 0l-9 9m9-9v6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+-                </svg>
+-              </ExternalDropdownItem>
+-              <ExternalDropdownItem 
+-                href="https://amzn.to/4nuMKkS"
+-                target="_blank"
+-                rel="noopener noreferrer"
+-              >
+-                Data Color SpyderX Pro
+-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+-                  <path d="M21 3h-6m6 0l-9 9m9-9v6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+-                </svg>
+-              </ExternalDropdownItem>
+-              <ExternalDropdownItem 
+-                href="https://amzn.to/4qwoph5"
+-                target="_blank"
+-                rel="noopener noreferrer"
+-              >
+-                X-Rite i1Basic Pro 3
+-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+-                  <path d="M21 3h-6m6 0l-9 9m9-9v6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+-                </svg>
+-              </ExternalDropdownItem>
+-            </DropdownContent>
+-          </DropdownContainer>
+-
+           {/* Calibration Software */}
+           <DropdownContainer 
+             onMouseEnter={() => handleDropdownHover(setShowSoftwareDropdown, true)}

@@ -1,0 +1,30 @@
+{
+  "name": "fnx-tools",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "The tools of fnx.tools: each tool in its own folder, built into one folder to deploy.",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:one": "node scripts/build.mjs --only",
+    "updates": "node scripts/check-updates.mjs",
+    "updates:apply": "node scripts/check-updates.mjs --apply",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "test": "vitest run",
+    "check": "npm run lint && npm run test",
+    "scan": "node scripts/scan.mjs",
+    "serve": "node scripts/serve.mjs",
+    "upload": "node scripts/upload.mjs",
+    "image": "node scripts/serve.mjs --image",
+    "build:server": "node scripts/build-server.mjs",
+    "host:check": "node scripts/host-check.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.15",
+    "adm-zip": "^0.6.1",
+    "ajv": "^8.20.0",
+    "vitest": "^5.0.5"
+  }
+}

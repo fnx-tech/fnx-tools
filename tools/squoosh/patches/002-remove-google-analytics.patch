@@ -1,0 +1,32 @@
+diff --git a/src/client/initial-app/index.tsx b/src/client/initial-app/index.tsx
+index 3f387ce..da86ed8 100644
+--- a/src/client/initial-app/index.tsx
++++ b/src/client/initial-app/index.tsx
+@@ -22,25 +22,5 @@ async function main() {
+ 
+ main();
+ 
+-// Analytics
+-{
+-  // Determine the current display mode.
+-  const displayMode =
+-    navigator.standalone ||
+-    window.matchMedia('(display-mode: standalone)').matches
+-      ? 'standalone'
+-      : 'browser';
+-
+-  // Setup analytics
+-  window.ga = window.ga || ((...args) => (ga.q = ga.q || []).push(args));
+-  ga('create', 'UA-128752250-1', 'auto');
+-  ga('set', 'transport', 'beacon');
+-  ga('set', 'dimension1', displayMode);
+-  ga('send', 'pageview', '/index.html', { title: 'Squoosh' });
+-  // Load the GA script without keeping the browser spinner going.
+-  addEventListener('load', () => {
+-    const script = document.createElement('script');
+-    script.src = 'https://www.google-analytics.com/analytics.js';
+-    document.head.appendChild(script);
+-  });
+-}
++// Analytics removed: keep the ga() calls elsewhere in the app harmless.
++window.ga = (() => {}) as any;

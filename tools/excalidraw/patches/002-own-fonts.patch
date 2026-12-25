@@ -1,0 +1,63 @@
+diff --git a/scripts/woff2/woff2-vite-plugins.js b/scripts/woff2/woff2-vite-plugins.js
+index b62a76c..1de03bf 100644
+--- a/scripts/woff2/woff2-vite-plugins.js
++++ b/scripts/woff2/woff2-vite-plugins.js
+@@ -1,5 +1,5 @@
+ // define `EXCALIDRAW_ASSET_PATH` as a SSOT
+-const OSS_FONTS_CDN = "https://excalidraw.nyc3.cdn.digitaloceanspaces.com/oss/";
++const OSS_FONTS_CDN = "/excalidraw/";
+ const OSS_FONTS_FALLBACK = "/";
+ 
+ /**
+@@ -24,9 +24,7 @@ module.exports.woff2BrowserPlugin = () => {
+ 
+       @font-face {
+         font-family: "Assistant";
+-        src: url(${OSS_FONTS_CDN}fonts/Assistant/Assistant-Regular.woff2)
+-            format("woff2"),
+-          url(./Assistant-Regular.woff2) format("woff2");
++        src: url(./Assistant/Assistant-Regular.woff2) format("woff2");
+         font-weight: 400;
+         style: normal;
+         display: swap;
+@@ -34,9 +32,7 @@ module.exports.woff2BrowserPlugin = () => {
+ 
+       @font-face {
+         font-family: "Assistant";
+-        src: url(${OSS_FONTS_CDN}fonts/Assistant/Assistant-Medium.woff2)
+-            format("woff2"),
+-          url(./Assistant-Medium.woff2) format("woff2");
++        src: url(./Assistant/Assistant-Medium.woff2) format("woff2");
+         font-weight: 500;
+         style: normal;
+         display: swap;
+@@ -44,9 +40,7 @@ module.exports.woff2BrowserPlugin = () => {
+ 
+       @font-face {
+         font-family: "Assistant";
+-        src: url(${OSS_FONTS_CDN}fonts/Assistant/Assistant-SemiBold.woff2)
+-            format("woff2"),
+-          url(./Assistant-SemiBold.woff2) format("woff2");
++        src: url(./Assistant/Assistant-SemiBold.woff2) format("woff2");
+         font-weight: 600;
+         style: normal;
+         display: swap;
+@@ -54,9 +48,7 @@ module.exports.woff2BrowserPlugin = () => {
+ 
+       @font-face {
+         font-family: "Assistant";
+-        src: url(${OSS_FONTS_CDN}fonts/Assistant/Assistant-Bold.woff2)
+-            format("woff2"),
+-          url(./Assistant-Bold.woff2) format("woff2");
++        src: url(./Assistant/Assistant-Bold.woff2) format("woff2");
+         font-weight: 700;
+         style: normal;
+         display: swap;
+@@ -69,7 +61,6 @@ module.exports.woff2BrowserPlugin = () => {
+           `<script>
+         // point into our CDN in prod, fallback to root (excalidraw.com) domain in case of issues
+         window.EXCALIDRAW_ASSET_PATH = [
+-          "${OSS_FONTS_CDN}",
+           "${OSS_FONTS_FALLBACK}",
+         ];
+       </script>

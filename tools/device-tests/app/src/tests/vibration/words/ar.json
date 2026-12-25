@@ -1,0 +1,23 @@
+{
+  "vibration.title": "الاهتزاز",
+  "vibration.summary": "يجعل هاتفك يهتز لتشعر إن كان محرّك الاهتزاز يعمل.",
+  "vibration.intro": "يفحص هذا قدرة جهازك على الاهتزاز.",
+  "vibration.short": "اهتزاز قصير (200 ms)",
+  "vibration.long": "اهتزاز طويل (1 s)",
+  "vibration.pattern": "نمط (ثلاث اهتزازات قصيرة)",
+  "vibration.what": "الاهتزاز",
+  "vibration.iphone": "لا تسمح أجهزة iPhone وiPad للمواقع بتشغيل الاهتزاز.",
+  "vibration.ask": "هل شعرت بالاهتزاز؟",
+  "vibration.yes": "نعم",
+  "vibration.no": "لا",
+  "vibration.works": "الاهتزاز يعمل.",
+  "vibration.refused": "رفض المتصفح تشغيل الاهتزاز.",
+  "vibration.reasons-intro": "يبقى الهاتف ساكنًا في الحالات الآتية:",
+  "vibration.reason-silent": "أن يكون في الوضع الصامت أو وضع عدم الإزعاج،",
+  "vibration.reason-saver": "أن يكون وضع توفير البطارية مفعّلًا،",
+  "vibration.reason-settings": "أن يكون الاهتزاز معطّلًا في إعدادات النظام.",
+  "vibration.start.title": "اشعر باهتزاز هاتفك",
+  "vibration.start.body": "اضغط «ابدأ» ثم اضغط زر اهتزاز وأخبرنا إن شعرت به.",
+  "vibration.ready": "جاهز",
+  "vibration.try": "اهتزّ الآن"
+}

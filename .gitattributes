@@ -1,0 +1,2 @@
+# patches must stay byte for byte as made
+*.patch -text

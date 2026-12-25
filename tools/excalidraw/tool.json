@@ -1,0 +1,126 @@
+{
+  "id": "excalidraw",
+  "name": {
+    "en": "Excalidraw",
+    "ar": "Excalidraw"
+  },
+  "summary": {
+    "en": "Sketch diagrams and ideas on a hand-drawn style whiteboard.",
+    "ar": "ارسم مخططاتك وأفكارك على لوحة بيضاء بأسلوب الرسم اليدوي."
+  },
+  "category": "diagrams",
+  "kind": "source",
+  "source": "https://github.com/excalidraw/excalidraw",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "iconSource": "favicon.svg",
+  "version": "v0.18.1",
+  "build": {
+    "repo": "https://github.com/excalidraw/excalidraw",
+    "ref": "v0.18.1",
+    "commit": "a2ec2889babf7d2295469c6d90ebe77fae57df84",
+    "node": "22",
+    "commands": [
+      "npx yarn@1.22.22 install --frozen-lockfile",
+      "npx yarn@1.22.22 build:app:docker --base=/excalidraw/"
+    ],
+    "env": {
+      "HUSKY": "0",
+      "VITE_APP_FIREBASE_CONFIG": "{}",
+      "VITE_APP_WS_SERVER_URL": "off"
+    },
+    "out": "excalidraw-app/build",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  "updates": {
+    "github": "excalidraw/excalidraw"
+  },
+  "dates": {
+    "added": "2026-10-17",
+    "updated": "2026-10-17",
+    "checked": "2026-10-17"
+  },
+  "history": [
+    {
+      "version": "v0.18.1",
+      "date": "2026-10-17",
+      "note": "First build from source."
+    }
+  ],
+  "outside": [
+    {
+      "host": "libraries.excalidraw.com",
+      "why": "Shape libraries: opened in a new tab when the visitor clicks Browse libraries; the chosen library is then fetched from it. Not contacted on load."
+    },
+    {
+      "host": "us-central1-excalidraw-room-persistence.cloudfunctions.net",
+      "why": "Only when the visitor submits a library for publishing (Publish library). Not contacted on load."
+    },
+    {
+      "host": "json.excalidraw.com",
+      "why": "Only when the visitor opens an existing share link (#json=...) made on excalidraw.com: the scene is fetched from it. Creating share links is turned off."
+    },
+    {
+      "host": "firebasestorage.googleapis.com",
+      "why": "Only when the visitor opens an excalidraw.com share link that holds images: the images are fetched from their public storage."
+    },
+    {
+      "host": "plus.excalidraw.com",
+      "why": "Links to Excalidraw+ (their paid version); the visitor's click opens them. Not contacted on load."
+    },
+    {
+      "host": "app.excalidraw.com",
+      "why": "Excalidraw+ links and the Save to Excalidraw+ export, only when the visitor clicks them."
+    },
+    {
+      "host": "esm.sh",
+      "why": "Backup source for fonts, used only if a font file from our own copy fails to load."
+    },
+    {
+      "host": "www.youtube.com",
+      "why": "Embedded content: contacted only when the visitor pastes a link from this site onto the board and the board shows it as an embed. Not contacted on load."
+    },
+    {
+      "host": "youtube.com",
+      "why": "Embedded content: contacted only when the visitor pastes a link from this site onto the board and the board shows it as an embed. Not contacted on load."
+    },
+    {
+      "host": "player.vimeo.com",
+      "why": "Embedded content: contacted only when the visitor pastes a link from this site onto the board and the board shows it as an embed. Not contacted on load."
+    },
+    {
+      "host": "www.figma.com",
+      "why": "Embedded content: contacted only when the visitor pastes a link from this site onto the board and the board shows it as an embed. Not contacted on load."
+    },
+    {
+      "host": "gist.github.com",
+      "why": "Embedded content: contacted only when the visitor pastes a link from this site onto the board and the board shows it as an embed. Not contacted on load."
+    },
+    {
+      "host": "giphy.com",
+      "why": "Embedded content: contacted only when the visitor pastes a link from this site onto the board and the board shows it as an embed. Not contacted on load."
+    },
+    {
+      "host": "embed.reddit.com",
+      "why": "Embedded content: contacted only when the visitor pastes a link from this site onto the board and the board shows it as an embed. Not contacted on load."
+    },
+    {
+      "host": "reddit.com",
+      "why": "Embedded content: contacted only when the visitor pastes a link from this site onto the board and the board shows it as an embed. Not contacted on load."
+    },
+    {
+      "host": "platform.twitter.com",
+      "why": "Embedded content: contacted only when the visitor pastes a link from this site onto the board and the board shows it as an embed. Not contacted on load."
+    },
+    {
+      "host": "twitter.com",
+      "why": "Embedded content: contacted only when the visitor pastes a link from this site onto the board and the board shows it as an embed. Not contacted on load."
+    },
+    {
+      "host": "x.com",
+      "why": "Embedded content: contacted only when the visitor pastes a link from this site onto the board and the board shows it as an embed. Not contacted on load."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+diff --git a/public/site.webmanifest b/public/site.webmanifest
+index 5204c6b..96c900a 100644
+--- a/public/site.webmanifest
++++ b/public/site.webmanifest
+@@ -2,26 +2,26 @@
+     "name": "BentoPDF",
+     "short_name": "BentoPDF",
+     "description": "Free online PDF tools - Privacy-first PDF toolkit that works 100% in your browser",
+-    "start_url": "/",
++    "start_url": "./",
+     "display": "standalone",
+     "background_color": "#262d3b",
+     "theme_color": "#4f46e5",
+     "orientation": "portrait-primary",
+     "icons": [
+         {
+-            "src": "/images/favicon-192x192.png",
++            "src": "images/favicon-192x192.png",
+             "sizes": "192x192",
+             "type": "image/png",
+             "purpose": "maskable any"
+         },
+         {
+-            "src": "/images/favicon-512x512.png",
++            "src": "images/favicon-512x512.png",
+             "sizes": "512x512",
+             "type": "image/png",
+             "purpose": "maskable any"
+         },
+         {
+-            "src": "/images/apple-touch-icon.png",
++            "src": "images/apple-touch-icon.png",
+             "sizes": "180x180",
+             "type": "image/png",
+             "purpose": "any"
+diff --git a/simple-index.html b/simple-index.html
+index e74e143..cd6140b 100644
+--- a/simple-index.html
++++ b/simple-index.html
+@@ -60,7 +60,7 @@
+               class="h-8 w-8"
+             />
+             <span class="text-white font-bold text-xl ml-2">
+-              <a href="/"
++              <a href="{{baseUrl}}"
+                 >{{#if brandName}}{{brandName}}{{else}}BentoPDF{{/if}}</a
+               >
+             </span>
+diff --git a/src/pages/pdf-multi-tool.html b/src/pages/pdf-multi-tool.html
+index a9021b2..877ee7c 100644
+--- a/src/pages/pdf-multi-tool.html
++++ b/src/pages/pdf-multi-tool.html
+@@ -134,7 +134,7 @@
+               class="h-8 w-8"
+             />
+             <span class="text-white font-bold text-xl ml-2">
+-              <a href="/"
++              <a href="{{baseUrl}}"
+                 >{{#if brandName}}{{brandName}}{{else}}BentoPDF{{/if}}</a
+               >
+             </span>

@@ -1,0 +1,678 @@
+{
+  "submitted": "2026-10-16T23:10:00.039Z",
+  "general": "",
+  "tools": [
+    {
+      "name": "IT Tools",
+      "category": "Developers",
+      "status": "Kept",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "CyberChef",
+      "category": "Security",
+      "status": "Kept",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "draw.io",
+      "category": "Diagrams",
+      "status": "Kept",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Excalidraw",
+      "category": "Diagrams",
+      "status": "Kept",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Open Resume",
+      "category": "Students and academics",
+      "status": "Kept",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Password tools",
+      "category": "Security",
+      "status": "Kept",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Certificate generator",
+      "category": "Students and academics",
+      "status": "Kept",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "QR code",
+      "category": "Everyday",
+      "status": "Replaced",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "PDF tools (BentoPDF)",
+      "category": "Documents",
+      "status": "Replaced",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Secret sharing (PrivateBin)",
+      "category": "Security",
+      "status": "Replaced",
+      "suggested": "First",
+      "want": true,
+      "note": "can we add post quntom.crypto?"
+    },
+    {
+      "name": "Internet speed test (LibreSpeed)",
+      "category": "Everyday",
+      "status": "Kept",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Short links (YOURLS)",
+      "category": "Everyday",
+      "status": "Kept",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "QR codes you can edit later",
+      "category": "Everyday",
+      "status": "Replaced",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "string-is",
+      "category": "Developers",
+      "status": "Dropped",
+      "suggested": "No",
+      "want": true,
+      "note": "Keep"
+    },
+    {
+      "name": "Reactive Resume",
+      "category": "Students and academics",
+      "status": "Dropped",
+      "suggested": "No",
+      "want": false,
+      "note": ""
+    },
+    {
+      "name": "Stirling PDF",
+      "category": "Documents",
+      "status": "Dropped",
+      "suggested": "No",
+      "want": false,
+      "note": ""
+    },
+    {
+      "name": "Memos",
+      "category": "Everyday",
+      "status": "Dropped",
+      "suggested": "No",
+      "want": false,
+      "note": ""
+    },
+    {
+      "name": "2FAuth",
+      "category": "Security",
+      "status": "Dropped",
+      "suggested": "No",
+      "want": false,
+      "note": ""
+    },
+    {
+      "name": "Attendize",
+      "category": "Everyday",
+      "status": "Dropped",
+      "suggested": "No",
+      "want": false,
+      "note": ""
+    },
+    {
+      "name": "Nextcloud, GitLab, Penpot",
+      "category": "Everyday",
+      "status": "Moved",
+      "suggested": "No",
+      "want": false,
+      "note": ""
+    },
+    {
+      "name": "Image compressor (Squoosh)",
+      "category": "Images and media",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Photo editor (miniPaint)",
+      "category": "Images and media",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "SVG optimizer (SVGOMG)",
+      "category": "Images and media",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Audio editor (AudioMass)",
+      "category": "Images and media",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Audio and video converter",
+      "category": "Images and media",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Background remover",
+      "category": "Images and media",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Screen recorder",
+      "category": "Images and media",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Text from images (OCR)",
+      "category": "Students and academics",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Citations and references",
+      "category": "Students and academics",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "GPA calculator",
+      "category": "Students and academics",
+      "status": "New",
+      "suggested": "First",
+      "want": false,
+      "note": ""
+    },
+    {
+      "name": "Word and character counter",
+      "category": "Students and academics",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Equation editor (MathLive)",
+      "category": "Students and academics",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Graph plotter",
+      "category": "Students and academics",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Charts from a spreadsheet (RAWGraphs)",
+      "category": "Students and academics",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Markdown editor with PDF export",
+      "category": "Students and academics",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Study timer (Pomodoro)",
+      "category": "Students and academics",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Speech to text, Arabic",
+      "category": "Students and academics",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Presentations (reveal.js)",
+      "category": "Students and academics",
+      "status": "Dropped",
+      "suggested": "No",
+      "want": false,
+      "note": ""
+    },
+    {
+      "name": "Research surveys (LimeSurvey)",
+      "category": "Students and academics",
+      "status": "Dropped",
+      "suggested": "No",
+      "want": false,
+      "note": ""
+    },
+    {
+      "name": "Mind maps",
+      "category": "Diagrams",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Database diagrams (drawDB)",
+      "category": "Diagrams",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "ChartDB",
+      "category": "Diagrams",
+      "status": "Dropped",
+      "suggested": "No",
+      "want": false,
+      "note": ""
+    },
+    {
+      "name": "Code playground (LiveCodes)",
+      "category": "Developers",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Barcode generator",
+      "category": "Developers",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Compare two texts",
+      "category": "Developers",
+      "status": "Dropped",
+      "suggested": "No",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Hijri and Gregorian converter",
+      "category": "Everyday",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Arabic on-screen keyboard",
+      "category": "Everyday",
+      "status": "New",
+      "suggested": "Later",
+      "want": false,
+      "note": ""
+    },
+    {
+      "name": "E-book reader",
+      "category": "Everyday",
+      "status": "New",
+      "suggested": "Later",
+      "want": false,
+      "note": ""
+    },
+    {
+      "name": "Offline translator",
+      "category": "Everyday",
+      "status": "New",
+      "suggested": "Later",
+      "want": false,
+      "note": ""
+    },
+    {
+      "name": "Meeting polls (Framadate)",
+      "category": "Everyday",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Temporary file sharing (Uguu)",
+      "category": "Everyday",
+      "status": "Dropped",
+      "suggested": "No",
+      "want": false,
+      "note": ""
+    },
+    {
+      "name": "Screen tests (display-test.app)",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Stuck pixel fixer",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Screen info",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Touch test",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Keyboard test",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Mouse and touchpad test",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Microphone test",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Speaker test",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Headphone test",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Camera test",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Sensors test",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Vibration test",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Battery info",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Gamepad test",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Location test",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Device info",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Device check (all tests in a row)",
+      "category": "Device testing",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Search box with a choice of provider",
+      "category": "Homepage",
+      "status": "Kept",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Set as my home page",
+      "category": "Homepage",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "\"Make this my home page\" pop-up",
+      "category": "Homepage",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Favorite sites (shortcuts)",
+      "category": "Homepage",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Shortcut group: AI",
+      "category": "Homepage",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Shortcut group: Social media",
+      "category": "Homepage",
+      "status": "Kept",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Shortcut group: Study",
+      "category": "Homepage",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Customize shortcuts",
+      "category": "Homepage",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Date and time card",
+      "category": "Homepage",
+      "status": "Kept",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Weather card",
+      "category": "Homepage",
+      "status": "Kept",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Location card",
+      "category": "Homepage",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Public IP card",
+      "category": "Homepage",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Your browser card",
+      "category": "Homepage",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "What the internet sees about you",
+      "category": "Privacy",
+      "status": "New",
+      "suggested": "First",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "Browser fingerprint score",
+      "category": "Privacy",
+      "status": "New",
+      "suggested": "Later",
+      "want": true,
+      "note": ""
+    },
+    {
+      "name": "DNS leak test",
+      "category": "Privacy",
+      "status": "New",
+      "suggested": "No",
+      "want": false,
+      "note": ""
+    }
+  ]
+}

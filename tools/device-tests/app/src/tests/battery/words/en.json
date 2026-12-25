@@ -1,0 +1,18 @@
+{
+  "battery.title": "Battery",
+  "battery.summary": "Shows your battery level, whether it is charging and how long it has left.",
+  "battery.intro": "This checks what your browser reports about your battery.",
+  "battery.level": "Battery level",
+  "battery.charging": "Charging",
+  "battery.not-charging": "Not charging",
+  "battery.time-to-full": "Time to full",
+  "battery.time-to-empty": "Time to empty",
+  "battery.minutes": "{minutes} min",
+  "battery.unknown": "Unknown",
+  "battery.reading": "Reading the battery…",
+  "battery.what": "Battery information",
+  "battery.blocked": "This browser has the battery reading, but does not allow it on this page.",
+  "battery.full": "Fully charged",
+  "battery.same-reading": "A computer with no battery reports the same reading.",
+  "battery.state": "Charging state"
+}

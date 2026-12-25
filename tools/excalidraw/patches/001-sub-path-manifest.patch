@@ -1,0 +1,68 @@
+diff --git a/excalidraw-app/vite.config.mts b/excalidraw-app/vite.config.mts
+index 57a4d19..74540eb 100644
+--- a/excalidraw-app/vite.config.mts
++++ b/excalidraw-app/vite.config.mts
+@@ -196,21 +196,21 @@ export default defineConfig(({ mode }) => {
+               type: "image/png",
+             },
+           ],
+-          start_url: "/",
++          start_url: "/excalidraw/",
+           id:"excalidraw",
+           display: "standalone",
+           theme_color: "#121212",
+           background_color: "#ffffff",
+           file_handlers: [
+             {
+-              action: "/",
++              action: "/excalidraw/",
+               accept: {
+                 "application/vnd.excalidraw+json": [".excalidraw"],
+               },
+             },
+           ],
+           share_target: {
+-            action: "/web-share-target",
++            action: "/excalidraw/web-share-target",
+             method: "POST",
+             enctype: "multipart/form-data",
+             params: {
+@@ -228,32 +228,32 @@ export default defineConfig(({ mode }) => {
+           },
+           screenshots: [
+             {
+-              src: "/screenshots/virtual-whiteboard.png",
++              src: "/excalidraw/screenshots/virtual-whiteboard.png",
+               type: "image/png",
+               sizes: "462x945",
+             },
+             {
+-              src: "/screenshots/wireframe.png",
++              src: "/excalidraw/screenshots/wireframe.png",
+               type: "image/png",
+               sizes: "462x945",
+             },
+             {
+-              src: "/screenshots/illustration.png",
++              src: "/excalidraw/screenshots/illustration.png",
+               type: "image/png",
+               sizes: "462x945",
+             },
+             {
+-              src: "/screenshots/shapes.png",
++              src: "/excalidraw/screenshots/shapes.png",
+               type: "image/png",
+               sizes: "462x945",
+             },
+             {
+-              src: "/screenshots/collaboration.png",
++              src: "/excalidraw/screenshots/collaboration.png",
+               type: "image/png",
+               sizes: "462x945",
+             },
+             {
+-              src: "/screenshots/export.png",
++              src: "/excalidraw/screenshots/export.png",
+               type: "image/png",
+               sizes: "462x945",
+             },

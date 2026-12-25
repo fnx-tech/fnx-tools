@@ -1,0 +1,23 @@
+{
+  "network.title": "الشبكة",
+  "network.summary": "يعرض هل أنت متصل بالإنترنت، وما يقدّره المتصفح عن الاتصال.",
+  "network.intro": "يعرض هذا ما يقوله متصفحك عن اتصالك، ولا يرسل شيئًا إلى أي جهة.",
+  "network.property": "الخاصية",
+  "network.value": "القيمة",
+  "network.status": "الاتصال الآن",
+  "network.online": "متصل",
+  "network.offline": "غير متصل",
+  "network.speed-class": "فئة السرعة (تقدير المتصفح)",
+  "network.downlink": "سرعة التنزيل (تقدير المتصفح)",
+  "network.downlink-value": "{mbps} ميغابت/ثانية",
+  "network.rtt": "زمن الاستجابة (تقدير المتصفح)",
+  "network.rtt-value": "{ms} مللي ثانية",
+  "network.data-saver": "توفير البيانات",
+  "network.on": "مفعّل",
+  "network.off": "غير مفعّل",
+  "network.type": "نوع الاتصال",
+  "network.not-given": "لم يوفّره المتصفح",
+  "network.missing": "غير متوفر في هذا المتصفح",
+  "network.no-speed-test": "لا يمكن إجراء اختبار حقيقي للسرعة هنا، لأنه يحتاج إلى خادم خارج هذه الأداة، وهذه الأداة لا تتصل بأي خادم.",
+  "network.card.title": "ما يبلّغ عنه المتصفح"
+}

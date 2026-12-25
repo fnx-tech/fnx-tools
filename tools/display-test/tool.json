@@ -1,0 +1,63 @@
+{
+  "id": "display-test",
+  "name": {
+    "en": "Display Test",
+    "ar": "اختبارات الشاشة"
+  },
+  "summary": {
+    "en": "Find dead pixels, check colours, brightness, contrast and motion blur.",
+    "ar": "اكتشف البكسلات الميتة، وافحص الألوان والسطوع والتباين وضبابية الحركة."
+  },
+  "category": "device-tests",
+  "kind": "source",
+  "source": "https://github.com/BryantWelch/display-test.app",
+  "license": "MIT",
+  "icon": "icon.png",
+  "iconSource": "public/logo512.png",
+  "version": "2026-08-08-c65d99e",
+  "build": {
+    "repo": "https://github.com/BryantWelch/display-test.app",
+    "ref": "main",
+    "commit": "c65d99e0e0ef4ab4272be8a02e561a46f3945881",
+    "commands": [
+      "npm ci",
+      "npx react-scripts build"
+    ],
+    "env": {
+      "NODE_OPTIONS": "--openssl-legacy-provider",
+      "PUBLIC_URL": "/display-test",
+      "GENERATE_SOURCEMAP": "false",
+      "CI": "false"
+    },
+    "out": "build",
+    "node": "22",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  "serve": {
+    "spa": true
+  },
+  "outside": [
+    {
+      "host": "storage.ko-fi.com",
+      "why": "On load: the author's Ko-fi button image in the footer."
+    },
+    {
+      "host": "fonts.googleapis.com",
+      "why": "Only when the visitor opens the text clarity test: it loads the font list for the font picker."
+    }
+  ],
+  "dates": {
+    "added": "2026-10-17",
+    "updated": "2026-10-17",
+    "checked": "2026-10-17"
+  },
+  "history": [
+    {
+      "version": "2026-08-08-c65d99e",
+      "date": "2026-10-17",
+      "note": "First build from source, without Google AdSense and the Amazon affiliate links, with a Support the author link."
+    }
+  ]
+}

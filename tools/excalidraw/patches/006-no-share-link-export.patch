@@ -1,0 +1,12 @@
+diff --git a/excalidraw-app/App.tsx b/excalidraw-app/App.tsx
+index 2cb6e77..0b2a4d4 100644
+--- a/excalidraw-app/App.tsx
++++ b/excalidraw-app/App.tsx
+@@ -802,7 +802,6 @@ const ExcalidrawWrapper = () => {
+           canvasActions: {
+             toggleTheme: true,
+             export: {
+-              onExportToBackend,
+               renderCustomUI: excalidrawAPI
+                 ? (elements, appState, files) => {
+                     return (

@@ -1,0 +1,18 @@
+{
+  "headphones.title": "اختبار سماعات الرأس",
+  "headphones.summary": "تحقق من اليسار واليمين، ومن توصيل الجهتين، ومن الجهة الأعلى صوتًا.",
+  "headphones.intro": "يتحقق من أن كل أذن تعزف في جهتها، وأن الجهتين موصولتان بالطريقة نفسها، وأن صوتهما متساوٍ.",
+  "headphones.missing": "تشغيل الصوت (Web Audio)",
+  "headphones.phase.title": "الطور",
+  "headphones.phase.help": "شغّل النغمة بطور متطابق، ثم مع عكس إحدى الجهتين. السماعات الموصولة صحيحًا يبدو صوتها في المنتصف أولًا، ثم منتشرًا.",
+  "headphones.phase.in": "طور متطابق",
+  "headphones.phase.inverted": "جهة معكوسة",
+  "headphones.balance.label": "التوازن",
+  "headphones.balance.help": "شغّل «كلاهما» وحرّك المقبض حتى تبدو النغمة في المنتصف؛ الجهة التي ابتعدت عنها هي الأعلى صوتًا.",
+  "headphones.balance.value": "اليسار {left}%، اليمين {right}%",
+  "headphones.start.title": "افحص كل أذن",
+  "headphones.start.body": "اضغط «ابدأ» ثم شغّل نغمة في الأذن اليسرى أو اليمنى أو كلتيهما، وتأكد من أن الجهتين موصولتان بالطريقة نفسها.",
+  "headphones.ready": "جاهز",
+  "headphones.setup.title": "الإعدادات",
+  "headphones.setup.note": "يسري أي تغيير على الصوت فورًا."
+}

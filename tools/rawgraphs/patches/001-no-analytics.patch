@@ -1,0 +1,20 @@
+diff --git a/index.html b/index.html
+index 419dc64..40176c3 100644
+--- a/index.html
++++ b/index.html
+@@ -12,15 +12,6 @@
+     <link rel="apple-touch-icon" href="/logo192.png" />
+     <link rel="manifest" href="/manifest.json" />
+     <title>RAWGraphs 2.1.0</title>
+-
+-    <!-- Global site tag (gtag.js) - Google Analytics -->
+-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-5816319-7"></script>
+-    <script>
+-      window.dataLayer = window.dataLayer || [];
+-      function gtag(){dataLayer.push(arguments);}
+-      gtag('js', new Date());
+-      gtag('config', 'UA-5816319-7');
+-    </script>
+   </head>
+   <body>
+     <noscript>You need to enable JavaScript to run this app.</noscript>

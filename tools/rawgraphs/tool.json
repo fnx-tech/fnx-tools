@@ -1,0 +1,50 @@
+{
+  "id": "rawgraphs",
+  "name": {
+    "en": "RAWGraphs",
+    "ar": "RAWGraphs"
+  },
+  "summary": {
+    "en": "Paste a table and get a chart ready for a paper or a slide.",
+    "ar": "الصق جدولك واحصل على رسم بياني جاهز لبحثك أو عرضك التقديمي."
+  },
+  "category": "students",
+  "kind": "source",
+  "source": "https://github.com/rawgraphs/rawgraphs-app",
+  "license": "Apache-2.0",
+  "icon": "icon.png",
+  "iconSource": "logo512.png",
+  "version": "v2.1.0",
+  "build": {
+    "repo": "https://github.com/rawgraphs/rawgraphs-app",
+    "ref": "v2.1.0",
+    "commit": "48c3b2ee9ff412721a2c99c7bed38e734b3fa534",
+    "commands": [
+      "npm ci",
+      "npx vite build --base=/rawgraphs/"
+    ],
+    "out": "build",
+    "node": "22"
+  },
+  "outside": [
+    {
+      "host": "query.wikidata.org",
+      "why": "Only when the visitor uses the SPARQL loader: it is the pre-filled query address. The URL loader contacts whatever address the visitor types."
+    }
+  ],
+  "updates": {
+    "github": "rawgraphs/rawgraphs-app"
+  },
+  "dates": {
+    "added": "2026-10-17",
+    "updated": "2026-10-17",
+    "checked": "2026-10-17"
+  },
+  "history": [
+    {
+      "version": "v2.1.0",
+      "date": "2026-10-17",
+      "note": "First build from source, without Google Analytics and its cookie banner."
+    }
+  ]
+}

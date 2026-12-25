@@ -1,0 +1,64 @@
+<!doctype html>
+<!-- Temporary home for local testing only (npm run serve shows it at /): the homepage mockup from
+     Fenix-Websites-V2/design/mockups, with its tool lists read from /tools.json. Never part of dist/. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fnx.tools homepage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/home/layout.css?v=4">
+<style>
+  /* One flat style for now; Fenix UI looks replace these tokens later. Only the sky changes. */
+  :root { --ink: oklch(0.25 0.02 255); --ink-2: oklch(0.45 0.02 255); --accent: oklch(0.56 0.13 40); --on-accent: oklch(0.99 0.005 85);
+    --up: oklch(0.5 0.12 150); --down: oklch(0.53 0.16 25);
+    --surface: oklch(0.985 0.004 85); --surface-line: oklch(0.88 0.008 255); --panel: oklch(0.985 0.004 85);
+    --surface-shadow: 0 1px 2px oklch(0.2 0.02 255 / .12); --halo: 0 1px 0 oklch(1 0 0 / .7);
+    --radius: 10px; --blur: 0px; --display: 'IBM Plex Sans Arabic', system-ui, sans-serif; --body: 'IBM Plex Sans Arabic', system-ui, sans-serif; }
+  :root[data-phase="night"], :root[data-phase="dusk"] { --ink: oklch(0.95 0.008 85); --ink-2: oklch(0.76 0.015 255); --accent: oklch(0.8 0.12 70); --on-accent: oklch(0.22 0.02 255);
+    --up: oklch(0.8 0.12 150); --down: oklch(0.76 0.14 25);
+    --surface: oklch(0.25 0.015 265); --surface-line: oklch(0.34 0.015 265); --panel: oklch(0.25 0.015 265);
+    --surface-shadow: 0 1px 2px oklch(0 0 0 / .3); --halo: 0 1px 6px oklch(0.1 0.02 265 / .8); --mono-l: 0.8; }
+  /* the astrolabe draws its lines in the page ink */
+  [data-sky="astrolabe"] .scene .line { fill: none; stroke: var(--ink); stroke-linecap: round; stroke-linejoin: round; }
+
+  /* sky motion, one set per sky */
+  [data-sky="garden"] .scene .cloud { animation: g-drift 120s linear infinite; }
+  [data-sky="garden"] .scene .cloud.c2 { animation-duration: 170s; animation-delay: -60s; }
+  [data-sky="garden"] .scene .flock { animation: g-fly 38s linear infinite; }
+  [data-sky="garden"] .scene .leaf-sway { animation: g-sway 7s ease-in-out infinite alternate; transform-origin: 1330px 980px; }
+  @keyframes g-drift { from { transform: translateX(-300px); } to { transform: translateX(1900px); } }
+  @keyframes g-fly { from { transform: translate(-200px, 0); } to { transform: translate(1800px, -120px); } }
+  @keyframes g-sway { from { transform: rotate(-.6deg); } to { transform: rotate(.6deg); } }
+
+  [data-sky="astrolabe"] .scene .twinkle { animation: a-tw 4s ease-in-out infinite alternate; }
+  [data-sky="astrolabe"] .scene .twinkle:nth-child(3n) { animation-delay: -1.3s; }
+  [data-sky="astrolabe"] .scene .twinkle:nth-child(3n+1) { animation-delay: -2.6s; }
+  [data-sky="astrolabe"] .scene .flock { animation: a-fly 46s linear infinite; }
+  @keyframes a-tw { from { opacity: .35; } to { opacity: 1; } }
+  @keyframes a-fly { from { transform: translate(-160px, 40px); } to { transform: translate(1760px, -80px); } }
+
+  [data-sky="tigris"] .scene .shimmer { animation: t-shim 5s ease-in-out infinite alternate; }
+  [data-sky="tigris"] .scene .shimmer:nth-child(2n) { animation-delay: -2s; }
+  [data-sky="tigris"] .scene .shimmer:nth-child(3n) { animation-delay: -3.4s; }
+  [data-sky="tigris"] .scene .flock { animation: t-fly 52s linear infinite; }
+  [data-sky="tigris"] .scene .frond { animation: t-sway 6s ease-in-out infinite alternate; transform-origin: 150px 470px; }
+  @keyframes t-shim { from { opacity: .15; transform: translateX(-12px); } to { opacity: .6; transform: translateX(12px); } }
+  @keyframes t-fly { from { transform: translate(1700px, 30px) scale(-1, 1); } to { transform: translate(-200px, -60px) scale(-1, 1); } }
+  @keyframes t-sway { from { transform: rotate(-1deg); } to { transform: rotate(1.2deg); } }
+
+  .scene .owl-eyes { animation: blink 6s infinite; transform-origin: center; transform-box: fill-box; }
+  @keyframes blink { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+</style>
+</head>
+<body>
+<div id="sceneHost"></div>
+<main id="app"></main>
+<script src="/home/sky-garden.js?v=4"></script>
+<script src="/home/sky-astrolabe.js?v=4"></script>
+<script src="/home/sky-tigris.js?v=4"></script>
+<script src="/home/shared.js?v=4"></script>
+</body>
+</html>

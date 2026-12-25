@@ -1,0 +1,26 @@
+diff --git a/excalidraw-app/App.tsx b/excalidraw-app/App.tsx
+index 2cb6e77..30fe85e 100644
+--- a/excalidraw-app/App.tsx
++++ b/excalidraw-app/App.tsx
+@@ -238,7 +238,7 @@ const initializeScene = async (opts: {
+       }
+       scene.scrollToContent = true;
+       if (!roomLinkData) {
+-        window.history.replaceState({}, APP_NAME, window.location.origin);
++        window.history.replaceState({}, APP_NAME, location.origin + location.pathname);
+       }
+     } else {
+       // https://github.com/excalidraw/excalidraw/issues/1919
+@@ -255,10 +255,10 @@ const initializeScene = async (opts: {
+       }
+ 
+       roomLinkData = null;
+-      window.history.replaceState({}, APP_NAME, window.location.origin);
++      window.history.replaceState({}, APP_NAME, location.origin + location.pathname);
+     }
+   } else if (externalUrlMatch) {
+-    window.history.replaceState({}, APP_NAME, window.location.origin);
++    window.history.replaceState({}, APP_NAME, location.origin + location.pathname);
+ 
+     const url = externalUrlMatch[1];
+     try {

@@ -1,0 +1,46 @@
+{
+  "id": "device-tests",
+  "name": {
+    "en": "Device tests",
+    "ar": "اختبارات الجهاز"
+  },
+  "summary": {
+    "en": "Check your screen, keyboard, mouse, touch, sound, camera, sensors and more, right in the browser.",
+    "ar": "افحص شاشتك ولوحة المفاتيح والفأرة واللمس والصوت والكاميرا والحساسات وغيرها من المتصفح مباشرة."
+  },
+  "category": "device-tests",
+  "kind": "ours",
+  "source": "https://github.com/fnx-tech/fnx-tools",
+  "license": "AGPL-3.0-only",
+  "icon": "icon.svg",
+  "version": "0.2.0",
+  "build": {
+    "dir": "app",
+    "commands": [
+      "npm ci",
+      "npm run build"
+    ],
+    "out": "dist"
+  },
+  "serve": {
+    "spa": true
+  },
+  "outside": [],
+  "dates": {
+    "added": "2026-11-09",
+    "updated": "2026-12-21",
+    "checked": "2026-12-21"
+  },
+  "history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-11-09",
+      "note": "First version: 15 device tests and the device check."
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-12-21",
+      "note": "Fenix app look, a start card on every test, a grouped device check, new sounds, device model, highest refresh rate, and two new pages: Bluetooth, USB and NFC, and Network."
+    }
+  ]
+}

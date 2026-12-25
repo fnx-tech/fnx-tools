@@ -1,0 +1,44 @@
+diff --git a/src/App.js b/src/App.js
+index bab7734..91e7b88 100644
+--- a/src/App.js
++++ b/src/App.js
+@@ -22,7 +22,6 @@ import baseCharts from './charts'
+ import useSafeCustomCharts from './hooks/useSafeCustomCharts'
+ import useDataLoader from './hooks/useDataLoader'
+ import isPlainObject from 'lodash/isPlainObject'
+-import CookieConsent from 'react-cookie-consent'
+ import CustomChartLoader from './components/CustomChartLoader'
+ import CustomChartWarnModal from './components/CustomChartWarnModal'
+ 
+@@ -318,31 +317,6 @@ function App() {
+           </Section>
+         )}
+         <Footer />
+-        <CookieConsent
+-          location="bottom"
+-          buttonText="Got it!"
+-          style={{ background: '#f5f5f5', color: '#646467' }}
+-          buttonStyle={{
+-            background: '#646467',
+-            color: 'white',
+-            fontSize: '13px',
+-            borderRadius: '3px',
+-            padding: '5px 20px',
+-          }}
+-          buttonClasses="btn btn-default btn-grey"
+-          acceptOnScroll={true}
+-        >
+-          This website uses Google Analytics to anonymously collect browsing
+-          data.{' '}
+-          <a
+-            href="https://rawgraphs.io/privacy/"
+-            target="_blank"
+-            rel="noopener noreferrer"
+-            className="ml-2 text-body border-bottom border-dark"
+-          >
+-            Learn More
+-          </a>
+-        </CookieConsent>
+       </div>
+       <ScreenSizeAlert />
+     </div>

@@ -1,0 +1,23 @@
+{
+  "network.title": "Network",
+  "network.summary": "Shows whether you are online and what your browser estimates about the connection.",
+  "network.intro": "This shows what your browser says about your connection. It sends nothing anywhere.",
+  "network.property": "Property",
+  "network.value": "Value",
+  "network.status": "Connection now",
+  "network.online": "Online",
+  "network.offline": "Offline",
+  "network.speed-class": "Speed class (browser's estimate)",
+  "network.downlink": "Download speed (browser's estimate)",
+  "network.downlink-value": "{mbps} Mb/s",
+  "network.rtt": "Round-trip time (browser's estimate)",
+  "network.rtt-value": "{ms} ms",
+  "network.data-saver": "Data saver",
+  "network.on": "On",
+  "network.off": "Off",
+  "network.type": "Connection type",
+  "network.not-given": "Not given by the browser",
+  "network.missing": "Not available in this browser",
+  "network.no-speed-test": "A real speed test is not possible here: it would need a server outside this tool, and this tool contacts none.",
+  "network.card.title": "What the browser reports"
+}

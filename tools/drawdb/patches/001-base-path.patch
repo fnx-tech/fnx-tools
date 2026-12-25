@@ -1,0 +1,84 @@
+diff --git a/src/App.jsx b/src/App.jsx
+index 9ae9334..49bebd5 100644
+--- a/src/App.jsx
++++ b/src/App.jsx
+@@ -22,7 +22,7 @@ export default function App() {
+   );
+ 
+   return (
+-    <BrowserRouter>
++    <BrowserRouter basename={import.meta.env.BASE_URL}>
+       <SettingsContextProvider>
+         <RestoreScroll />
+         {isLegacyHost() ? (
+diff --git a/src/components/EditorHeader/ControlPanel.jsx b/src/components/EditorHeader/ControlPanel.jsx
+index 4933c57..33f6b02 100644
+--- a/src/components/EditorHeader/ControlPanel.jsx
++++ b/src/components/EditorHeader/ControlPanel.jsx
+@@ -1162,7 +1162,7 @@ export default function ControlPanel({
+           {t("saved_as_copy")}{" "}
+           <Typography.Text
+             link={{
+-              href: `/editor/diagrams/${newId}${window.location.search}`,
++              href: `${import.meta.env.BASE_URL}editor/diagrams/${newId}${window.location.search}`,
+               target: "_blank",
+               rel: "noopener noreferrer",
+             }}
+@@ -1189,7 +1189,7 @@ export default function ControlPanel({
+         function: () => setModal(MODAL.NEW),
+       },
+       new_window: {
+-        function: () => window.open("/editor", "_blank"),
++        function: () => window.open(import.meta.env.BASE_URL + "editor", "_blank"),
+       },
+       open: {
+         function: open,
+@@ -1975,7 +1975,7 @@ export default function ControlPanel({
+         function: () => window.open(socials.discord, "_blank"),
+       },
+       report_bug: {
+-        function: () => window.open("/bug-report", "_blank"),
++        function: () => window.open(import.meta.env.BASE_URL + "bug-report", "_blank"),
+       },
+     },
+   };
+diff --git a/src/components/EditorHeader/Modal/Modal.jsx b/src/components/EditorHeader/Modal/Modal.jsx
+index 99157a6..e3ee3e6 100644
+--- a/src/components/EditorHeader/Modal/Modal.jsx
++++ b/src/components/EditorHeader/Modal/Modal.jsx
+@@ -271,7 +271,8 @@ export default function Modal({
+         setModal(MODAL.NONE);
+         return;
+       case MODAL.NEW:
+-        window.open("/editor/templates/" + selectedTemplateId, "_blank");
++        window.open(
++          import.meta.env.BASE_URL + "editor/templates/" + selectedTemplateId, "_blank");
+         setModal(MODAL.NONE);
+         return;
+       case MODAL.LANGUAGE:
+diff --git a/src/components/EditorHeader/Modal/Share.jsx b/src/components/EditorHeader/Modal/Share.jsx
+index fa6d052..342265c 100644
+--- a/src/components/EditorHeader/Modal/Share.jsx
++++ b/src/components/EditorHeader/Modal/Share.jsx
+@@ -43,7 +43,7 @@ export default function Share({ title, setModal }) {
+   });
+ 
+   const url = useMemo(() => {
+-    const baseUrl = window.location.origin + "/editor?shareId=" + gistId;
++    const baseUrl = window.location.origin + import.meta.env.BASE_URL + "editor?shareId=" + gistId;
+     const params = new URLSearchParams();
+     Object.entries(embedSettings).forEach(([key, value]) => {
+       if (value) {
+diff --git a/src/pages/Templates.jsx b/src/pages/Templates.jsx
+index b542a8e..4876cf4 100644
+--- a/src/pages/Templates.jsx
++++ b/src/pages/Templates.jsx
+@@ -22,7 +22,7 @@ export default function Templates() {
+   };
+ 
+   const forkTemplate = (id) => {
+-    window.open("/editor/templates/" + id, "_blank");
++    window.open(import.meta.env.BASE_URL + "editor/templates/" + id, "_blank");
+   };
+ 
+   useEffect(() => {

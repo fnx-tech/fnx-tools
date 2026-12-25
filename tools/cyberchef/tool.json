@@ -1,0 +1,41 @@
+{
+  "id": "cyberchef",
+  "name": {
+    "en": "CyberChef",
+    "ar": "CyberChef"
+  },
+  "summary": {
+    "en": "Encode, decode, hash and encrypt text and files.",
+    "ar": "ترميز النصوص والملفات وفك ترميزها وتشفيرها واستخراج بصماتها."
+  },
+  "category": "security",
+  "kind": "hosted",
+  "source": "https://github.com/gchq/CyberChef",
+  "license": "Apache-2.0",
+  "icon": "icon.png",
+  "iconSource": "images/cyberchef-128x128.png",
+  "version": "v11.5.0",
+  "release": {
+    "url": "https://github.com/gchq/CyberChef/releases/download/v11.5.0/CyberChef_8cd426dd4f40f1423912d5fad91b578a86a65112.zip",
+    "sha256": "f6478925d3eaa16ec08626a85f5b85eed10d531a5e18700615fed7ecb024cccf",
+    "root": "",
+    "entry": "CyberChef_v11.5.0.html"
+  },
+  "updates": {
+    "github": "gchq/CyberChef",
+    "asset": "^CyberChef_.*\\.zip$",
+    "entry": "CyberChef_{version}.html"
+  },
+  "dates": {
+    "added": "2026-10-17",
+    "updated": "2026-10-17",
+    "checked": "2026-10-17"
+  },
+  "history": [
+    {
+      "version": "v11.5.0",
+      "date": "2026-10-17",
+      "note": "Replaces v10.8.2 from the old client-tools repo."
+    }
+  ]
+}

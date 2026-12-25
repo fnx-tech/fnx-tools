@@ -1,0 +1,70 @@
+{
+  "id": "drawdb",
+  "name": {
+    "en": "drawDB",
+    "ar": "drawDB"
+  },
+  "summary": {
+    "en": "Draw database tables and their links, then get the SQL.",
+    "ar": "صمّم جداول قاعدة البيانات وعلاقاتها بالرسم، ثم احصل على شيفرة SQL جاهزة."
+  },
+  "category": "diagrams",
+  "kind": "source",
+  "source": "https://github.com/drawdb-io/drawdb",
+  "license": "AGPL-3.0",
+  "icon": "icon.png",
+  "iconSource": "favicon.ico",
+  "version": "v1.8.2",
+  "build": {
+    "repo": "https://github.com/drawdb-io/drawdb",
+    "ref": "v1.8.2",
+    "commit": "e4e696f2d2b1a17ac99ad1d062927582ff994a3c",
+    "node": "20",
+    "commands": [
+      "npm ci",
+      "npm install --no-save --no-audit --no-fund bootstrap-icons@1.11.1 @fortawesome/fontawesome-free@6.5.2",
+      "npx vite build --base=/drawdb/"
+    ],
+    "env": {
+      "NODE_OPTIONS": "--max-old-space-size=4096",
+      "HUSKY": "0"
+    },
+    "out": "dist"
+  },
+  "updates": {
+    "github": "drawdb-io/drawdb"
+  },
+  "dates": {
+    "added": "2026-10-17",
+    "updated": "2026-10-17",
+    "checked": "2026-10-17"
+  },
+  "history": [
+    {
+      "version": "v1.8.2",
+      "date": "2026-10-17",
+      "note": "First build from source, without Vercel analytics, with the icon fonts served from our copy, under the base path /drawdb/."
+    }
+  ],
+  "serve": {
+    "spa": true
+  },
+  "outside": [
+    {
+      "host": "api.github-star-counter.workers.dev",
+      "why": "Landing page only (the authors' own page, kept as credit): asks for the GitHub star count shown on the page."
+    },
+    {
+      "host": "react-tweet.vercel.app",
+      "why": "Landing page only (the authors' own page, kept as credit): loads the tweets shown on the page."
+    },
+    {
+      "host": "cdn.jsdelivr.net",
+      "why": "The code editor (Monaco) used by the DBML editor panel, SQL import and the migration view loads its files from here the first time one of those panels opens. Not loaded on page load."
+    },
+    {
+      "host": "cdnjs.cloudflare.com",
+      "why": "PDF preview helper (pdfobject), fetched only when a visitor exports a PDF and the library needs it."
+    }
+  ]
+}

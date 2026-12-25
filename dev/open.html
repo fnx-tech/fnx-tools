@@ -1,0 +1,62 @@
+<!doctype html>
+<!-- Temporary frame page for local testing only: a fnx.tools bar on top, the tool underneath. Never part of dist/.
+     Usage: /tools/open.html?<id>. The final version belongs to the homepage app (fnx-home). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fnx.tools</title>
+<style>
+  :root { --bar:#1d1d1b; --ink:#ececE6; --muted:#a0a098; --accent:#5cc2a6; --line:#32322e; }
+  * { box-sizing: border-box }
+  html, body { margin:0; height:100%; background:var(--bar); font:14px/1.4 system-ui, "Segoe UI", sans-serif }
+  body { display:flex; flex-direction:column }
+  header { display:flex; align-items:center; gap:12px; height:44px; padding:0 12px; color:var(--ink); border-bottom:1px solid var(--line); flex:none }
+  header a { color:var(--ink); text-decoration:none; padding:6px 10px; border-radius:6px; white-space:nowrap }
+  header a:hover, header a:focus-visible { background:#2b2b28; outline:none }
+  .brand { font-weight:700; padding-left:0 }
+  .brand b { color:var(--accent) }
+  .name { font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+  .meta { color:var(--muted); font-size:12px; white-space:nowrap }
+  .spacer { flex:1 }
+  iframe { flex:1; width:100%; border:0; background:#fff }
+  .err { color:var(--ink); padding:24px }
+  @media (max-width:600px) { .meta, .src { display:none } }
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="/" title="Back to the home page">← Back</a>
+  <a class="brand" href="/">fnx<b>.</b>tools</a>
+  <span class="name" id="name"></span>
+  <span class="meta" id="meta"></span>
+  <span class="spacer"></span>
+  <a class="src" id="source" href="/tools/" target="_blank" rel="noopener">Source</a>
+  <a id="alone" href="/tools/" title="Open the tool without the bar">Open alone ↗</a>
+</header>
+<script>
+  const id = location.search.slice(1).split('&')[0];
+  fetch('/tools.json', { cache: 'no-store' })
+    .then((r) => r.json())
+    .then(({ tools }) => {
+      const tool = tools.find((t) => t.id === id);
+      if (!tool) throw new Error(`no built tool "${id}"`);
+      document.title = `${tool.name.en} · fnx.tools`;
+      document.getElementById('name').textContent = tool.name.en;
+      document.getElementById('meta').textContent = `${tool.version} · ${tool.license}`;
+      document.getElementById('source').href = tool.source;
+      document.getElementById('alone').href = tool.path;
+      const frame = document.createElement('iframe');
+      frame.src = tool.path;
+      frame.title = tool.name.en;
+      // what the tools may use inside the frame: files, clipboard, fullscreen, camera and microphone (device tests, recorders)
+      frame.allow = 'clipboard-read; clipboard-write; fullscreen; camera; microphone; display-capture; autoplay';
+      document.body.append(frame);
+    })
+    .catch((e) => {
+      const p = Object.assign(document.createElement('p'), { className: 'err', textContent: `Could not open the tool (${e.message}).` });
+      document.body.append(p);
+    });
+</script>
+</body>
+</html>

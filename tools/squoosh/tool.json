@@ -1,0 +1,55 @@
+{
+  "id": "squoosh",
+  "name": {
+    "en": "Squoosh",
+    "ar": "Squoosh"
+  },
+  "summary": {
+    "en": "Make images smaller, resize them and change their format, without upload.",
+    "ar": "صغّر حجم صورك وغيّر أبعادها وصيغتها دون رفعها إلى أي خادم."
+  },
+  "category": "images",
+  "kind": "source",
+  "source": "https://github.com/GoogleChromeLabs/squoosh",
+  "license": "Apache-2.0",
+  "icon": "icon.png",
+  "iconSource": "c/icon-large-cb438cac.png",
+  "version": "2024-08-19-e8d35e0",
+  "build": {
+    "repo": "https://github.com/GoogleChromeLabs/squoosh",
+    "ref": "dev",
+    "commit": "e8d35e0fb66eb16eff6fe8fc773eabcbb7128de3",
+    "node": "20",
+    "commands": [
+      "npm ci",
+      "npm run build"
+    ],
+    "env": {
+      "HUSKY": "0",
+      "DEPLOY_PRIME_URL": "https://fnx.tools"
+    },
+    "out": "build",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  "serve": {
+    "spa": true,
+    "headers": {
+      "Cross-Origin-Opener-Policy": "same-origin",
+      "Cross-Origin-Embedder-Policy": "require-corp"
+    }
+  },
+  "dates": {
+    "added": "2026-10-17",
+    "updated": "2026-10-17",
+    "checked": "2026-10-17"
+  },
+  "history": [
+    {
+      "version": "2024-08-19-e8d35e0",
+      "date": "2026-10-17",
+      "note": "First build from source (branch dev; the last release, v1.12.0, is from 2020), without Google Analytics, working under /squoosh/."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "battery.title": "البطارية",
+  "battery.summary": "يعرض مستوى البطارية، وهل هي تشحن، وكم بقي من الوقت.",
+  "battery.intro": "يعرض هذا ما يقوله متصفحك عن بطاريتك.",
+  "battery.level": "مستوى البطارية",
+  "battery.charging": "قيد الشحن",
+  "battery.not-charging": "لا تشحن",
+  "battery.time-to-full": "الوقت حتى الامتلاء",
+  "battery.time-to-empty": "الوقت حتى النفاد",
+  "battery.minutes": "{minutes} دقيقة",
+  "battery.unknown": "غير معروف",
+  "battery.reading": "جارٍ قراءة البطارية…",
+  "battery.what": "معلومات البطارية",
+  "battery.blocked": "يدعم هذا المتصفح قراءة البطارية، لكنه لا يسمح بها في هذه الصفحة.",
+  "battery.full": "مشحونة بالكامل",
+  "battery.same-reading": "الحاسوب الذي لا يحتوي على بطارية يُظهر القراءة نفسها.",
+  "battery.state": "حالة الشحن"
+}

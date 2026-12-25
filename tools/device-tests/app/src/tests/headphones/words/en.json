@@ -1,0 +1,18 @@
+{
+  "headphones.title": "Headphone test",
+  "headphones.summary": "Check left and right, the wiring of both sides, and which side is louder.",
+  "headphones.intro": "Checks that each ear plays on its own side, that both sides are wired the same way, and that they are equally loud.",
+  "headphones.missing": "Sound playback (Web Audio)",
+  "headphones.phase.title": "Phase",
+  "headphones.phase.help": "Play in phase, then with one side inverted. Correctly wired headphones sound centred first, then spread out.",
+  "headphones.phase.in": "In phase",
+  "headphones.phase.inverted": "One side inverted",
+  "headphones.balance.label": "Balance",
+  "headphones.balance.help": "Play Both and move the handle until the sound seems centred; the side you moved away from is the louder one.",
+  "headphones.balance.value": "Left {left}%, right {right}%",
+  "headphones.start.title": "Check each ear",
+  "headphones.start.body": "Press Start, then play a sound in the left ear, the right ear or both, and check that both sides are wired the same way.",
+  "headphones.ready": "Ready",
+  "headphones.setup.title": "Settings",
+  "headphones.setup.note": "A change applies to the sound at once."
+}

@@ -1,0 +1,22 @@
+diff --git a/excalidraw-app/App.tsx b/excalidraw-app/App.tsx
+index 30fe85e..cd2a57c 100644
+--- a/excalidraw-app/App.tsx
++++ b/excalidraw-app/App.tsx
+@@ -793,6 +793,7 @@ const ExcalidrawWrapper = () => {
+       })}
+     >
+       <Excalidraw
++        aiEnabled={false}
+         excalidrawAPI={excalidrawRefCallback}
+         onChange={onChange}
+         initialData={initialStatePromiseRef.current.promise}
+@@ -891,9 +892,6 @@ const ExcalidrawWrapper = () => {
+           )}
+         </OverwriteConfirmDialog>
+         <AppFooter onChange={() => excalidrawAPI?.refresh()} />
+-        {excalidrawAPI && <AIComponents excalidrawAPI={excalidrawAPI} />}
+-
+-        <TTDDialogTrigger />
+         {isCollaborating && isOffline && (
+           <div className="collab-offline-warning">
+             {t("alerts.collabOfflineWarning")}

@@ -1,0 +1,20 @@
+@layer theme, base, components, utilities;
+
+@import "@fenix/ui/contract.css" layer(utilities);
+@import "@fenix/ui/brands/fenix.css" layer(utilities);
+@import "@fenix/ui/looks/soft.css" layer(utilities);
+@import "@fenix/ui/features/app-shell.css" layer(utilities);
+@import "@fenix/ui/features/text-effect.css" layer(utilities);
+@import "@fenix/ui/features/card-surface.css" layer(utilities);
+
+@import "@fenix/ui/fenix-fonts.css";
+
+@import "tailwindcss";
+@import "@fenix/ui/tailwind.css";
+
+/* Portalled parts (sheets, dialogs, popovers) sit outside the page's text-colour container, so body carries the Fenix foreground. */
+@layer base {
+  body {
+    color: rgb(var(--foreground));
+  }
+}

@@ -1,0 +1,12 @@
+diff --git a/js/PreConfig.js b/js/PreConfig.js
+index 6ccc3ca..42542a3 100644
+--- a/js/PreConfig.js
++++ b/js/PreConfig.js
+@@ -11,3 +11,7 @@ window.DRAWIO_LIGHTBOX_URL = null; // Replace with your lightbox URL, eg. https:
+ window.DRAW_MATH_URL = 'math4/es5';
+ window.DRAWIO_CONFIG = null; // Replace with your custom draw.io configurations. For more details, https://www.drawio.com/doc/faq/configure-diagram-editor
+ urlParams['sync'] = 'manual';
++// fnx.tools: no outside services (Google Drive, OneDrive, GitHub, GitLab, Trello, Microsoft 365, logging)
++// and no service worker. Same as opening draw.io with ?stealth=1&pwa=0, but always on.
++urlParams['stealth'] = '1';
++urlParams['pwa'] = '0';

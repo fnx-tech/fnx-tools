@@ -1,0 +1,51 @@
+{
+  "id": "speed-test",
+  "name": {
+    "en": "Internet speed test",
+    "ar": "اختبار سرعة الإنترنت"
+  },
+  "summary": {
+    "en": "Measure your internet speed to a nearby server and to a server abroad, and see the gap.",
+    "ar": "قِس سرعة الإنترنت لديك مع خادم قريب ومع خادم خارج البلد، واعرف الفرق بينهما."
+  },
+  "category": "everyday",
+  "kind": "ours",
+  "source": "https://github.com/fnx-tech/fnx-tools",
+  "license": "AGPL-3.0-only",
+  "icon": "icon.svg",
+  "version": "0.1.0",
+  "build": {
+    "dir": "app",
+    "commands": [
+      "npm ci",
+      "npm run build"
+    ],
+    "out": "dist"
+  },
+  "outside": [
+    {
+      "host": "speed.cloudflare.com",
+      "why": "Only after Start: the nearby test downloads and uploads test data here, and reads which data centre answers."
+    },
+    {
+      "host": "locate.measurementlab.net",
+      "why": "Only after Start, unless abroad is skipped: asks M-Lab for a test server in the chosen country."
+    },
+    {
+      "host": "*.measurement-lab.org",
+      "why": "Only after Start, unless abroad is skipped: the M-Lab test server found for the chosen country, reached over a secure WebSocket."
+    }
+  ],
+  "dates": {
+    "added": "2026-12-21",
+    "updated": "2026-12-21",
+    "checked": "2026-12-21"
+  },
+  "history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-21",
+      "note": "Empty page in the Fenix app frame."
+    }
+  ]
+}

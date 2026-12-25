@@ -1,0 +1,15 @@
+diff --git a/excalidraw-app/index.html b/excalidraw-app/index.html
+index 750824c..9ecd8df 100644
+--- a/excalidraw-app/index.html
++++ b/excalidraw-app/index.html
+@@ -92,10 +92,6 @@
+       }
+     </style>
+ 
+-    <!-- Warmup the connection for Google fonts -->
+-    <link rel="preconnect" href="https://fonts.googleapis.com" />
+-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+-
+     <!------------------------------------------------------------------------->
+     <% if (typeof PROD != 'undefined' && PROD == true) { %>
+     <script>

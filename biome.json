@@ -1,0 +1,8 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "files": { "includes": ["**", "!dist", "!.cache", "!node_modules", "!dev/home", "!docs", "!tools/*/icon.svg", "!tools/*/app"] },
+  "formatter": { "indentStyle": "space", "indentWidth": 2, "lineWidth": 160 },
+  "javascript": { "formatter": { "quoteStyle": "single" } },
+  "linter": { "rules": { "preset": "recommended", "suspicious": { "noExplicitAny": "error" } } },
+  "overrides": [{ "includes": ["tools/**/tool.json"], "formatter": { "enabled": false } }]
+}

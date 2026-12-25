@@ -1,0 +1,45 @@
+{
+  "id": "drawio",
+  "name": {
+    "en": "draw.io",
+    "ar": "draw.io"
+  },
+  "summary": {
+    "en": "Draw diagrams, flowcharts and org charts.",
+    "ar": "ارسم المخططات والمخططات الانسيابية والهياكل التنظيمية."
+  },
+  "category": "diagrams",
+  "kind": "hosted",
+  "source": "https://github.com/jgraph/drawio",
+  "license": "Apache-2.0",
+  "icon": "icon.svg",
+  "iconSource": "images/drawio.svg",
+  "version": "v32.4.1",
+  "release": {
+    "url": "https://github.com/jgraph/drawio/releases/download/v32.4.1/draw.war",
+    "sha256": "b83663313ccdecef6581476a7eaa96750bccf1bfdc3768981eb5d95e94be7820",
+    "root": "",
+    "entry": "index.html",
+    "exclude": [
+      "META-INF",
+      "WEB-INF"
+    ]
+  },
+  "updates": {
+    "github": "jgraph/drawio",
+    "asset": "^draw.war$",
+    "entry": "index.html"
+  },
+  "dates": {
+    "added": "2026-10-17",
+    "updated": "2026-10-17",
+    "checked": "2026-10-17"
+  },
+  "history": [
+    {
+      "version": "v32.4.1",
+      "date": "2026-10-17",
+      "note": "Replaces the draw.io copy in the old client-tools repo."
+    }
+  ]
+}

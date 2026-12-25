@@ -1,0 +1,49 @@
+{
+  "id": "audiomass",
+  "name": {
+    "en": "AudioMass",
+    "ar": "AudioMass"
+  },
+  "summary": {
+    "en": "Record, cut and convert audio in the browser.",
+    "ar": "سجّل الصوت وقصّه وحوّله بين الصيغ مباشرة من المتصفح."
+  },
+  "category": "everyday",
+  "kind": "source",
+  "source": "https://github.com/pkalogiros/AudioMass",
+  "license": "MIT",
+  "icon": "icon.png",
+  "iconSource": "icon.png",
+  "version": "2026-08-20-21f5ee1",
+  "build": {
+    "repo": "https://github.com/pkalogiros/AudioMass",
+    "ref": "production",
+    "commit": "21f5ee1362a47be6f0dbe6e4969a15e43d21b044",
+    "out": "src",
+    "exclude": [
+      "audiomass-server.go",
+      "audiomass-server.py"
+    ],
+    "notices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.md"
+    ]
+  },
+  "outside": [
+    {
+      "host": "audiomass.co",
+      "why": "The apple-touch-icon (home-screen icon) loads from audiomass.co; fetched only when a visitor adds the tool to an iPhone home screen."
+    }
+  ],
+  "dates": {
+    "added": "2026-10-17",
+    "updated": "2026-10-17",
+    "checked": "2026-10-17"
+  },
+  "history": [
+    {
+      "version": "2026-08-20-21f5ee1",
+      "date": "2026-10-17"
+    }
+  ]
+}

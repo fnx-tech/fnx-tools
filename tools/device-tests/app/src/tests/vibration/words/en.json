@@ -1,0 +1,23 @@
+{
+  "vibration.title": "Vibration",
+  "vibration.summary": "Makes your phone buzz so you can feel whether the vibration motor works.",
+  "vibration.intro": "This checks that your device can vibrate.",
+  "vibration.short": "Short buzz (200 ms)",
+  "vibration.long": "Long buzz (1 s)",
+  "vibration.pattern": "Pattern (three short)",
+  "vibration.what": "Vibration",
+  "vibration.iphone": "iPhones and iPads do not let websites vibrate.",
+  "vibration.ask": "Did you feel it?",
+  "vibration.yes": "Yes",
+  "vibration.no": "No",
+  "vibration.works": "Vibration works.",
+  "vibration.refused": "The browser refused to vibrate.",
+  "vibration.reasons-intro": "A phone stays still when:",
+  "vibration.reason-silent": "it is in silent or do-not-disturb mode;",
+  "vibration.reason-saver": "battery saver is on;",
+  "vibration.reason-settings": "vibration is turned off in the system settings.",
+  "vibration.start.title": "Feel your phone buzz",
+  "vibration.start.body": "Press Start, then press a buzz button and say whether you felt it.",
+  "vibration.ready": "Ready",
+  "vibration.try": "Buzz now"
+}
